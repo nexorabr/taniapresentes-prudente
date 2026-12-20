@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Tânia Presentes | Presidente Prudente</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chonburi&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--co:#10288a;--no:#09124a;--am:#e0a23f;--ve:#1f6f55;--li:#f6f2e9;--la:#b4500f;--tx:#14181f;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.55 Figtree,sans-serif;color:var(--tx);background:var(--li)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Chonburi,serif;font-weight:400;line-height:1.08}
+.w{max-width:1180px;margin:0 auto;padding:0 var(--m)}
+sec,section{padding:72px 0}
+.rot{font:700 13px/1 Figtree;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;background:var(--am);color:var(--no);font-weight:700;text-decoration:none;border:2px solid var(--am)}
+.btn.vz{background:transparent;color:#fff;border-color:#fff}
+.aneis{position:absolute;pointer-events:none;z-index:0;opacity:.45}.topo .tx>*:not(svg),.loja .w{position:relative;z-index:1}
+/* topo */
+.topo{background:var(--no);color:#fff;padding:0;position:relative;overflow:hidden}
+.topo .foto{aspect-ratio:4/3;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{position:relative;padding:36px var(--m) 56px}
+.topo .nome{font:700 13px/1 Figtree;letter-spacing:.18em;text-transform:uppercase;color:var(--am);margin-bottom:16px}
+.topo h1{font-size:clamp(46px,13vw,74px);margin-bottom:18px}
+.topo h1 em{font-style:normal;color:var(--am)}
+.topo p{max-width:34em;margin-bottom:26px;font-size:18px}
+.topo .bt{display:flex;gap:12px;flex-wrap:wrap}
+.topo .aneis{width:260px;right:-90px;bottom:-60px;color:var(--co);opacity:.9}
+@media(min-width:900px){.topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:640px;align-items:stretch}
+.topo .tx{order:1;padding:80px 56px 80px max(var(--m),calc((100vw - 1180px)/2));align-self:center}.topo .foto{order:2;aspect-ratio:auto;height:100%}.topo .aneis{width:420px;left:-160px;right:auto;bottom:-140px}}
+/* faixa */
+.faixa{background:var(--am);color:var(--no);padding:22px 0}
+.faixa .w{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:baseline;justify-content:center;text-align:center}
+.faixa b{font:400 34px Chonburi}
+.faixa span{font-weight:700}
+/* vitrine */
+.vit{background:var(--li)}
+.vit h2{font-size:clamp(34px,8vw,52px);color:var(--no);margin-bottom:12px}
+.vit .rot{color:var(--co)}
+.vit .in{max-width:34em;margin-bottom:36px}
+.grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.item{background:var(--no);color:#fff;display:flex;flex-direction:column;min-width:0}
+.item .pic{aspect-ratio:4/5;overflow:hidden;background:#1a2466}
+.item .pic img{width:100%;height:100%;object-fit:cover}
+.item .tt{padding:16px 16px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.item .n{font:700 13px Figtree;letter-spacing:.14em;color:var(--am)}
+.item h3{font-size:16px;hyphens:none}
+.item .tt>p:not(.n){font-size:14.5px;line-height:1.45;color:#e4e7f5}
+.item .btn{margin-top:auto;min-height:46px;padding:0 14px;font-size:15px}
+@media(min-width:900px){.grade{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.item h3{font-size:22px}}
+/* a loja */
+.loja{background:var(--co);color:#fff;position:relative;overflow:hidden}
+.loja .rot{color:var(--am)}
+.loja .fr{font:400 clamp(26px,6.4vw,44px)/1.2 Chonburi;max-width:22em;margin-bottom:34px}
+.loja .duas{display:grid;gap:14px}
+.loja .pic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+@media(min-width:900px){.loja .duas{grid-template-columns:1.4fr 1fr}.loja .duas .pic:last-child img{aspect-ratio:auto;height:100%}}
+/* parede */
+.parede{background:var(--no);color:#fff;padding:56px 0;overflow:hidden}
+.parede .rot{color:var(--am)}
+.parede h2{font-size:clamp(30px,7vw,46px);margin-bottom:28px;max-width:16em}
+.pratos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pr{aspect-ratio:1;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;padding:12%;font:700 clamp(12px,3.4vw,17px)/1.15 Figtree;position:relative;box-shadow:inset 0 0 0 5px rgba(255,255,255,.9)}
+.pr::after{content:"";position:absolute;inset:16%;border-radius:50%;border:1.5px solid currentColor;opacity:.45}
+.pr:nth-child(1){background:var(--am);color:var(--no)}.pr:nth-child(2){background:var(--li);color:var(--co)}.pr:nth-child(3){background:#2c7a60;color:#fff}
+.pr:nth-child(4){background:var(--co);color:#fff}.pr:nth-child(5){background:var(--la);color:#fff}.pr:nth-child(6){background:#e9d9b8;color:var(--no)}
+@media(min-width:900px){.pratos{grid-template-columns:repeat(6,minmax(0,1fr))}}
+/* galeria */
+.gal{background:var(--li)}
+.gal h2{font-size:clamp(32px,7vw,48px);color:var(--no);margin-bottom:28px}
+.gal .rot{color:var(--co)}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gg .pic img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.gg .larga{grid-column:1/-1}.gg .larga img{aspect-ratio:4/3}
+@media(min-width:900px){.gg{grid-template-columns:repeat(4,minmax(0,1fr))}.gg .larga{grid-column:span 2}}
+/* depoimentos */
+.dep{background:var(--ve);color:#fff}
+.dep .rot{color:#fde7b0}
+.dep h2{font-size:clamp(32px,7vw,48px);margin-bottom:30px}
+.dd{display:grid;gap:16px}
+blockquote{background:var(--li);color:var(--tx);padding:26px 24px}
+.st{color:var(--la);letter-spacing:.12em;font-size:20px;margin-bottom:10px}
+cite{display:block;margin-top:14px;font:700 14px Figtree;font-style:normal;color:var(--co)}
+@media(min-width:900px){.dd{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* pedido */
+.ped{background:var(--li)}
+.ped h2{font-size:clamp(32px,7vw,48px);color:var(--no);margin-bottom:12px}
+.ped .rot{color:var(--co)}
+.ped form{max-width:760px;border:3px solid var(--co);padding:26px 22px;background:#fff}
+.ped fieldset{border:0;padding:0;margin-bottom:18px}
+.ped legend{font:700 18px Figtree;margin-bottom:12px;color:var(--no)}
+.ped fieldset{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.ped legend{grid-column:1/-1}
+.ped label{display:flex;align-items:center;padding:0 14px;border:2px solid #c9cde0;background:var(--li);font-weight:500}
+.ped label:has(:checked){background:var(--co);color:#fff;border-color:var(--co)}
+.ped label:has(:focus-visible){outline:3px solid var(--am);outline-offset:2px}
+.ped input[type=text]{border:2px solid #c9cde0;padding:0 12px;margin:8px 0 18px;font-family:inherit}
+.ped [data-msg]{background:var(--li);border-left:5px solid var(--am);padding:14px 16px;margin-bottom:20px;font-size:15px}
+/* duvidas */
+.duv{background:var(--no);color:#fff}
+.duv .rot{color:var(--am)}
+.duv h2{font-size:clamp(32px,7vw,48px);margin-bottom:26px}
+details{border-top:1px solid #3a4590;max-width:820px}details:last-child{border-bottom:1px solid #3a4590}
+summary{font-weight:700;padding:8px 0;font-size:18px}
+details p{padding:0 0 18px;color:#e4e7f5;max-width:40em}
+/* horario */
+.hor{background:var(--am);color:var(--no)}
+.hor .rot{color:var(--no)}
+.hor h2{font-size:clamp(32px,7vw,48px);margin-bottom:26px}
+.hh{display:grid;gap:30px}
+.hor table{border-collapse:collapse;width:100%;max-width:420px}
+.hor td{padding:9px 0;border-bottom:1px solid rgba(9,18,74,.3)}.hor td:last-child{text-align:right;font-weight:700}
+.hor .end h3{font-size:26px;margin-bottom:10px}.hor .end p{margin-bottom:20px}
+.hor .btn{background:var(--no);border-color:var(--no);color:#fff}
+@media(min-width:900px){.hh{grid-template-columns:1fr 1fr}}
+footer{background:var(--no);color:#cfd3ef;padding:28px var(--m) 96px;text-align:center;font-size:14px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform .3s;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.fixo.v{transform:none}
+@media(min-width:900px){.fixo{display:none}}
+</style></head><body>
+<header class="topo">
+ <div class="foto"><img src="img/hero.jpg" alt="Travessas e assadeiras de cerâmica azul-cobalto sobre toalha branca" width="1600" height="900" fetchpriority="high" data-abre="0"></div>
+ <div class="tx">
+  <p class="nome" data-abre="1">Presidente Prudente · SP</p>
+  <h1 data-abre="2">Tânia <em>Presentes</em></h1>
+  <p data-abre="3">Louças, vidros, utilidades, perfumaria da casa e pelúcia. Escolha o que quer ver, monte o pedido e mande direto no WhatsApp.</p>
+  <div class="bt" data-abre="4" data-cta-topo><a class="btn" data-btn href="#pedido">Montar meu pedido</a><a class="btn vz" data-btn href="#vitrine">Ver a vitrine</a></div>
+  <svg class="aneis" viewBox="0 0 400 400" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="200" cy="200" r="190" stroke-width="2"/><circle cx="200" cy="200" r="158" stroke-width="10"/><circle cx="200" cy="200" r="120" stroke-width="2"/><circle cx="200" cy="200" r="70" stroke-width="2" stroke-dasharray="3 9"/></g></svg>
+ </div>
+</header>
+<div class="faixa"><div class="w"><b>4,8</b><span>no Google · 103 avaliações</span></div></div>
+<section class="vit" id="vitrine"><div class="w">
+ <p class="rot">Da vitrine</p><h2>Oito cantos da loja</h2><p class="in">Cada item abaixo leva a uma mensagem pronta no WhatsApp. É só tocar e perguntar o que tem hoje.</p>
+ <div class="grade">
+<article class="item" data-entra="foto"><div class="pic"><img src="img/travessas.jpg" alt="Travessas e assadeiras de cerâmica azul-cobalto, com alças e tampa, sobre toalha branca." loading="lazy"></div><div class="tt"><p class="n">01</p><h3>Travessas de cerâmica azul-cobalto</h3><p>Travessas e assadeiras de cerâmica azul-cobalto, com alças e tampa, sobre toalha branca.</p><a class="btn" data-btn href="https://wa.me/5518996851182?text=Oi%2C%20T%C3%A2nia%20Presentes%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%20travessas%20de%20cer%C3%A2mica%20azul-cobalto.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Perguntar</a></div></article>
+<article class="item" data-entra="foto"><div class="pic"><img src="img/vaso-azul.jpg" alt="Vaso azul alto, de vidro brilhante, com folhagem de pontas rosadas, ao lado das travessas." loading="lazy"></div><div class="tt"><p class="n">02</p><h3>Vaso azul com folhagem</h3><p>Vaso azul alto, de vidro brilhante, com folhagem de pontas rosadas, ao lado das travessas.</p><a class="btn" data-btn href="https://wa.me/5518996851182?text=Oi%2C%20T%C3%A2nia%20Presentes%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%20vaso%20azul.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Perguntar</a></div></article>
+<article class="item" data-entra="foto"><div class="pic"><img src="img/pratos.jpg" alt="Pratos lisos e estampados em prateleiras de vidro, de branco a azul, verde e vermelho." loading="lazy"></div><div class="tt"><p class="n">03</p><h3>Pratos e louças</h3><p>Pratos lisos e estampados em prateleiras de vidro, de branco a azul, verde e vermelho.</p><a class="btn" data-btn href="https://wa.me/5518996851182?text=Oi%2C%20T%C3%A2nia%20Presentes%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%20pratos%20e%20lou%C3%A7as.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Perguntar</a></div></article>
+<article class="item" data-entra="foto"><div class="pic"><img src="img/eletro.jpg" alt="Caixas de eletroportáteis e louça branca nas prateleiras do alto." loading="lazy"></div><div class="tt"><p class="n">04</p><h3>Eletroportáteis</h3><p>Caixas de eletroportáteis e louça branca nas prateleiras do alto.</p><a class="btn" data-btn href="https://wa.me/5518996851182?text=Oi%2C%20T%C3%A2nia%20Presentes%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%20eletroport%C3%A1teis.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Perguntar</a></div></article>
+<article class="item" data-entra="foto"><div class="pic"><img src="img/vidros.jpg" alt="Vasos e peças de vidro verde, âmbar e azul, em prateleiras com moldura de madeira." loading="lazy"></div><div class="tt"><p class="n">05</p><h3>Vidros verdes e âmbar</h3><p>Vasos e peças de vidro verde, âmbar e azul, em prateleiras com moldura de madeira.</p><a class="btn" data-btn href="https://wa.me/5518996851182?text=Oi%2C%20T%C3%A2nia%20Presentes%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%20vidros%20verdes%20e%20%C3%A2mbar.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Perguntar</a></div></article>
+<article class="item" data-entra="foto"><div class="pic"><img src="img/sabonetes-flow.jpg" alt="Sabonetes em caixa florida, vela em lata azul estampada e difusor, sobre um jogo americano laranja." loading="lazy"></div><div class="tt"><p class="n">06</p><h3>Sabonetes, vela e difusor</h3><p>Sabonetes em caixa florida, vela em lata azul estampada e difusor, sobre um jogo americano laranja.</p><a class="btn" data-btn href="https://wa.me/5518996851182?text=Oi%2C%20T%C3%A2nia%20Presentes%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%20sabonetes%2C%20vela%20e%20difusor.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Perguntar</a></div></article>
+<article class="item" data-entra="foto"><div class="pic"><img src="img/vaso-planta-flow.jpg" alt="Vaso de cerâmica texturizada com planta verde, ao lado de cestos de vime." loading="lazy"></div><div class="tt"><p class="n">07</p><h3>Vaso texturizado com planta</h3><p>Vaso de cerâmica texturizada com planta verde, ao lado de cestos de vime.</p><a class="btn" data-btn href="https://wa.me/5518996851182?text=Oi%2C%20T%C3%A2nia%20Presentes%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%20vaso%20texturizado%20com%20planta.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Perguntar</a></div></article>
+<article class="item" data-entra="foto"><div class="pic"><img src="img/macaco.jpg" alt="Macaco de pelúcia grande, marrom, sentado numa cadeira de vime." loading="lazy"></div><div class="tt"><p class="n">08</p><h3>Pelúcia de macaco</h3><p>Macaco de pelúcia grande, marrom, sentado numa cadeira de vime.</p><a class="btn" data-btn href="https://wa.me/5518996851182?text=Oi%2C%20T%C3%A2nia%20Presentes%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%20pel%C3%BAcia%20de%20macaco.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Perguntar</a></div></article>
+ </div></div></section>
+<section class="loja"><div class="w">
+ <p class="rot">A loja</p>
+ <p class="fr" data-palavras>Balcão de vidro com moldura de madeira clara, prateleiras até o teto e um corredor longo de louças, panelas e vasos.</p>
+ <div class="duas"><div data-entra="foto"><div class="pic"><img src="img/balcao.jpg" alt="Balcão de vidro com molduras de madeira clara e prateleiras com bolsas e vidros ao fundo" loading="lazy"></div></div>
+ <div data-entra="foto"><div class="pic"><img src="img/corredor.jpg" alt="Corredor da loja com prateleiras de madeira clara, louças e uma planta" loading="lazy"></div></div></div>
+</div><svg class="aneis" style="width:300px;right:-140px;bottom:-120px;color:#1a39a8" viewBox="0 0 400 400" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="200" cy="200" r="190" stroke-width="2"/><circle cx="200" cy="200" r="158" stroke-width="10"/><circle cx="200" cy="200" r="120" stroke-width="2"/><circle cx="200" cy="200" r="70" stroke-width="2" stroke-dasharray="3 9"/></g></svg></section>
+<section class="parede"><div class="w">
+ <p class="rot">Para presentear</p><h2>Quem já foi, achou de tudo</h2>
+ <div class="pratos"><div class="pr">Decoração</div><div class="pr">Bolsas</div><div class="pr">Bijuterias</div><div class="pr">Utilidades para casa</div><div class="pr">Cristais</div><div class="pr">Brinquedos</div></div>
+</div></section>
+<section class="gal"><div class="w">
+ <p class="rot">De pertinho</p><h2>Prateleira por prateleira</h2>
+ <div class="gg">
+  <div class="larga" data-entra="foto"><div class="pic"><img src="img/louca-prateleira.jpg" alt="Prateleiras de vidro cheias de pratos e xícaras" loading="lazy"></div></div>
+  <div data-entra="foto"><div class="pic"><img src="img/vidros.jpg" alt="Vidros verdes, âmbar e azuis em prateleiras de madeira" loading="lazy"></div></div>
+  <div data-entra="foto"><div class="pic"><img src="img/macaco.jpg" alt="Pelúcia de macaco numa cadeira de vime" loading="lazy"></div></div>
+  <div data-entra="foto"><div class="pic"><img src="img/vaso-planta.jpg" alt="Vaso texturizado com planta verde" loading="lazy"></div></div>
+  <div data-entra="foto"><div class="pic"><img src="img/sabonetes.jpg" alt="Sabonetes, vela e difusor sobre jogo americano laranja" loading="lazy"></div></div>
+  <div class="larga" data-entra="foto"><div class="pic"><img src="img/assadeira.jpg" alt="Assadeira redonda de cerâmica azul-cobalto com alças, sobre toalha de linho" loading="lazy"></div></div>
+ </div></div></section>
+<section class="dep"><div class="w"><p class="rot">No Google</p><h2>Quem deu 5 estrelas</h2><div class="dd">
+<blockquote data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><p>“Loja com uma diversidade imensa de itens, vai desde decoração até roupas, bolsas, bijuterias, tudo de muito bom gosto e com várias opções de presentes. O atendimento também é um ponto de destaque, pois a loja, apesar de familiar, tem uma equipe muito simpática e atenciosa, vale a pena a visita!!!”</p><cite>Dirce F. · no Google</cite></blockquote>
+<blockquote data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><p>“Excelente atendimento. Ambiente climatizado e aconchegante. Bons preços. Grande variedade de produtos para uso pessoal, em casa ou presentes, adulto e infantil. Vale a pena conhecer e comprar.”</p><cite>Fernanda V. · no Google</cite></blockquote>
+<blockquote data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><p>“Os presentes mais lindos em um lugar só!!! Tem de tudo, desde roupas, bolsas, maquiagem, utilidades para casa, cristais, brinquedos,etc!!! Atendimento de primeira qualidade!!!”</p><cite>Joandély B. · no Google</cite></blockquote>
+<blockquote data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><p>“Ótimo atendimento. Muita variedade. Você encontra presentes para aniversário, casamento, formatura, chá de bebê...”</p><cite>Denise N. · no Google</cite></blockquote>
+</div></div></section>
+<section class="ped" id="pedido"><div class="w"><p class="rot">Pedido</p><h2>Monte o pedido</h2>
+ <form data-pedido="5518996851182" data-oi="Oi, Tânia Presentes! Vim pelo site e quero" data-verbo="saber de" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>O que te interessa?</legend><label><input type="checkbox" value="travessas azul-cobalto">Travessas azul-cobalto</label><label><input type="checkbox" value="pratos e louças">Pratos e louças</label><label><input type="checkbox" value="vidros verdes e âmbar">Vidros verdes e âmbar</label><label><input type="checkbox" value="sabonetes, vela e difusor">Sabonetes, vela e difusor</label><label><input type="checkbox" value="vasos e plantas">Vasos e plantas</label><label><input type="checkbox" value="pelúcia">Pelúcia</label></fieldset>
+  <label for="det" style="border:0;background:none;padding:0;font-weight:700;display:block">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quem é, para quando">
+  <p data-msg aria-live="polite">Oi, Tânia Presentes! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5518996851182" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form></div></section>
+<section class="duv"><div class="w"><p class="rot">Dúvidas</p><h2>O que mais perguntam</h2><details><summary>Como faço um pedido?</summary><p>Marque o que interessa em “Monte o pedido” e envie. A mensagem já vai pronta para o WhatsApp da loja.</p></details><details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details><details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details><details><summary>Qual o horário?</summary><p>Segunda a sexta, das 8h30 às 18h. Sábado, das 8h30 às 13h. Domingo fechado.</p></details><details><summary>Dá para ir até a loja?</summary><p>Dá. Fica na R. Manoel Ruíz García, 637, Jardim Aviação, Presidente Prudente. Tem o botão do mapa mais abaixo.</p></details><details><summary>Tem presente para quê?</summary><p>Quem já comprou conta no Google que achou presente para aniversário, casamento, formatura e chá de bebê.</p></details></div></section>
+<section class="hor"><div class="w"><p class="rot">Horário e endereço</p><h2>Venha conhecer</h2><div class="hh">
+ <table><tr><td>Segunda a sexta</td><td>8h30 às 18h</td></tr><tr><td>Sábado</td><td>8h30 às 13h</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table>
+ <div class="end"><h3>Tânia Presentes</h3><p>R. Manoel Ruíz García, 637<br>Jardim Aviação, Presidente Prudente, SP<br>CEP 19020-530</p><a class="btn" data-btn href="https://maps.google.com/?cid=2255281478632210304" target="_blank" rel="noopener">Abrir no mapa</a></div></div></div></section>
+<footer>Tânia Presentes · Presidente Prudente, SP</footer>
+<a class="btn fixo" data-btn href="#pedido" id="fx">Montar meu pedido</a>
+<script src="kit.js" defer></script>
+<script>addEventListener("scroll",()=>document.getElementById("fx").classList.toggle("v",scrollY>700),{passive:true})</script>
+</body></html>
